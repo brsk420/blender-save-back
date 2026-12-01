@@ -1,0 +1,27 @@
+schema_version = "1.0.0"
+
+id = "save_back"
+version = "1.0.0"
+name = "Save Back"
+tagline = "Re-export 3D files with their original export settings"
+maintainer = "Andrei (brsk420)"
+type = "add-on"
+
+website = "https://github.com/brsk420/blender-save-back"
+
+tags = ["Import-Export"]
+
+blender_version_min = "5.0.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 Andrei"]
+
+[permissions]
+files = "Read 3D files and write them back with the detected export settings"
+
+[build]
+paths_exclude_pattern = [
+  "__pycache__/",
+  "/.git/",
+  "/*.zip",
+]
