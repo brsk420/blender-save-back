@@ -17,7 +17,7 @@ license = ["SPDX:GPL-3.0-or-later"]
 copyright = ["2026 Andrei"]
 
 [permissions]
-files = "Read 3D files and write them back with the detected export settings"
+files = "Read 3D files and write them back with the same settings"
 
 [build]
 paths_exclude_pattern = [

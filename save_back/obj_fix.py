@@ -103,6 +103,8 @@ def _reorder(body, order):
 
 
 def fix_obj(path, spec, mtl_existed_before, orig_lines=None):
+    if not os.path.exists(path):  # nothing to export (empty scene)
+        return
     with open(path, "r", encoding="utf-8") as f:
         lines = f.read().splitlines()
 
